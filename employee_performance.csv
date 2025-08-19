@@ -1,0 +1,101 @@
+employee_id,department,region,performance_score,years_experience,satisfaction_rating
+EMP001,Marketing,North America,75.33,8,4.0
+EMP002,Customer Support,Middle East,82.83,10,4.9
+EMP003,IT,Latin America,89.33,15,4.9
+EMP004,R&D,Middle East,68.04,6,4.7
+EMP005,Finance,Africa,63.81,9,4.1
+EMP006,Finance,Latin America,83.45,2,4.5
+EMP007,HR,Latin America,87.38,17,4.2
+EMP008,Operations,Asia Pacific,68.95,12,3.9
+EMP009,R&D,Latin America,58.85,6,2.8
+EMP010,IT,Middle East,92.62,3,4.5
+EMP011,HR,Latin America,70.9,12,4.6
+EMP012,Customer Support,Asia Pacific,75.71,19,4.1
+EMP013,Operations,Asia Pacific,88.51,0,4.6
+EMP014,Finance,Africa,82.03,7,4.1
+EMP015,Finance,Middle East,84.41,13,3.0
+EMP016,Finance,Europe,63.36,15,3.2
+EMP017,Marketing,Europe,76.66,13,3.0
+EMP018,Sales,Latin America,82.83,11,3.4
+EMP019,Sales,Africa,64.14,18,2.6
+EMP020,Marketing,North America,62.0,14,4.0
+EMP021,R&D,Latin America,94.29,1,3.3
+EMP022,HR,Africa,75.67,1,4.1
+EMP023,Marketing,Middle East,65.43,18,3.5
+EMP024,Marketing,Middle East,94.85,16,4.2
+EMP025,Sales,Middle East,93.62,19,3.4
+EMP026,IT,Middle East,77.33,9,3.2
+EMP027,Finance,Middle East,90.31,5,3.7
+EMP028,Sales,Africa,62.55,14,4.2
+EMP029,R&D,Africa,66.15,10,3.4
+EMP030,HR,Asia Pacific,83.01,4,4.8
+EMP031,R&D,Europe,88.87,0,2.6
+EMP032,Finance,Middle East,89.25,7,3.5
+EMP033,HR,North America,71.18,20,4.9
+EMP034,Customer Support,Africa,90.51,11,3.9
+EMP035,Customer Support,North America,89.04,11,3.6
+EMP036,Operations,North America,92.43,4,3.9
+EMP037,Marketing,North America,86.41,6,3.9
+EMP038,HR,Asia Pacific,81.76,3,4.3
+EMP039,IT,Africa,78.23,5,2.8
+EMP040,Sales,North America,69.89,12,3.1
+EMP041,HR,Middle East,92.61,19,4.0
+EMP042,Sales,Latin America,93.95,14,4.7
+EMP043,HR,North America,66.36,2,3.9
+EMP044,Customer Support,Asia Pacific,67.21,7,3.1
+EMP045,Finance,Africa,74.42,19,4.2
+EMP046,IT,Asia Pacific,72.94,15,4.3
+EMP047,Marketing,North America,94.78,12,3.1
+EMP048,Sales,Africa,62.04,17,3.4
+EMP049,Sales,Latin America,55.72,9,3.8
+EMP050,Finance,North America,74.76,18,3.7
+EMP051,Customer Support,Asia Pacific,62.15,16,3.5
+EMP052,IT,Europe,69.66,18,3.2
+EMP053,Customer Support,Middle East,84.77,4,2.7
+EMP054,Operations,Asia Pacific,83.84,20,2.6
+EMP055,R&D,Africa,67.32,8,4.9
+EMP056,Customer Support,North America,76.7,11,4.6
+EMP057,HR,Middle East,75.35,20,3.4
+EMP058,Finance,North America,80.45,0,4.9
+EMP059,HR,Africa,65.02,0,4.2
+EMP060,Marketing,North America,78.59,14,3.7
+EMP061,Marketing,Europe,94.16,1,3.7
+EMP062,Finance,Middle East,74.47,15,2.7
+EMP063,Operations,Middle East,91.24,7,2.7
+EMP064,Marketing,Africa,72.38,12,4.0
+EMP065,Marketing,Europe,69.0,20,3.9
+EMP066,Sales,Asia Pacific,80.8,0,3.0
+EMP067,Finance,North America,81.76,15,4.9
+EMP068,Operations,Latin America,89.57,6,4.5
+EMP069,HR,North America,64.21,4,2.8
+EMP070,Customer Support,North America,74.97,2,4.8
+EMP071,IT,Asia Pacific,77.88,11,4.9
+EMP072,Finance,North America,85.74,15,5.0
+EMP073,HR,Europe,56.74,18,2.6
+EMP074,Operations,Europe,94.78,4,4.3
+EMP075,IT,Middle East,73.8,13,3.9
+EMP076,IT,Africa,66.18,4,4.3
+EMP077,IT,Latin America,90.34,14,4.9
+EMP078,HR,North America,84.91,16,4.2
+EMP079,Marketing,North America,93.12,13,4.6
+EMP080,HR,Asia Pacific,68.23,19,4.7
+EMP081,Operations,Africa,77.11,4,4.6
+EMP082,R&D,Europe,77.89,11,3.6
+EMP083,Marketing,Latin America,94.21,15,3.1
+EMP084,HR,Middle East,58.01,15,3.5
+EMP085,Marketing,Europe,67.23,20,4.7
+EMP086,Marketing,Africa,62.64,6,2.9
+EMP087,IT,Middle East,65.74,3,3.8
+EMP088,R&D,Asia Pacific,74.41,0,3.1
+EMP089,Operations,Asia Pacific,69.91,4,4.0
+EMP090,Sales,North America,70.79,9,4.7
+EMP091,HR,Africa,88.77,4,4.7
+EMP092,IT,Latin America,92.2,3,3.1
+EMP093,IT,Middle East,57.82,1,4.8
+EMP094,R&D,Europe,63.36,19,4.0
+EMP095,IT,Africa,81.85,9,3.4
+EMP096,Sales,Africa,69.35,18,4.3
+EMP097,Sales,Asia Pacific,65.17,0,3.7
+EMP098,Sales,North America,66.81,4,3.4
+EMP099,HR,North America,67.9,12,4.3
+EMP100,HR,Middle East,88.95,3,3.1
